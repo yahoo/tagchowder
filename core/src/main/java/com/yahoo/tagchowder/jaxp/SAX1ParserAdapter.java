@@ -183,7 +183,7 @@ public class SAX1ParserAdapter implements org.xml.sax.Parser {
             if (qn == null) {
                 qn = localName;
             }
-            // Also, need to wrap Attributes to look like AttributeLost
+            // Also, need to wrap Attributes to look like AttributeList
             mAttrWrapper.setAttributes(attrs);
             docHandler.startElement(qn, mAttrWrapper);
         }
