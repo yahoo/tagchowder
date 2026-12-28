@@ -65,6 +65,6 @@ public class JAXPTest {
 
         Document doc = DocumentBuilderFactory.newInstance().newDocumentBuilder().parse(f);
 
-        System.out.println("Succesfully built DOM tree from '" + f + "', -> " + doc);
+        System.out.println("Successfully built DOM tree from '" + f + "', -> " + doc);
     }
 }

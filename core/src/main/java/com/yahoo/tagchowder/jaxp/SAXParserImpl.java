@@ -130,7 +130,7 @@ public class SAXParserImpl extends SAXParser {
      *
      * @param name name of feature
      * @return value of feature
-     * @throws SAXNotRecognizedException SAXNotRecognizedExceptionn
+     * @throws SAXNotRecognizedException SAXNotRecognizedException
      * @throws SAXNotSupportedException SAXNotSupportedException
      */
     public boolean getFeature(final String name) throws SAXNotRecognizedException, SAXNotSupportedException {

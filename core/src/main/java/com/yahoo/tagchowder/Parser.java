@@ -952,7 +952,7 @@ public class Parser extends DefaultHandler implements ScanHandler, XMLReader, Le
         return str;
     }
 
-    // Split the supplied String into words or phrases seperated by spaces.
+    // Split the supplied String into words or phrases separated by spaces.
     // Recognises quotes around a phrase and doesn't split it.
     private static String[] split(final String val) throws IllegalArgumentException {
         String value = val.trim();

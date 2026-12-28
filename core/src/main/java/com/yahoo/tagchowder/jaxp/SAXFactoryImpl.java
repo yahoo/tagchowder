@@ -47,7 +47,7 @@ public class SAXFactoryImpl extends SAXParserFactory {
     private SAXParserImpl prototypeParser = null;
 
     /**
-     * This Map contains explicitly set features that can be succesfully set for XMLReader instances. Temporary storage is needed due to JAXP design:
+     * This Map contains explicitly set features that can be successfully set for XMLReader instances. Temporary storage is needed due to JAXP design:
      * multiple readers can be instantiated from a single factory, and settings can be changed between instantiations.
      * <p>
      * Note that we wouldn't need this map if we could create instances directly using the prototype instance.
@@ -77,7 +77,7 @@ public class SAXFactoryImpl extends SAXParserFactory {
     }
 
     /**
-     * Defines that the specified feature is to enabled/disabled (as per second argument) on reader instances created by this factory.
+     * Defines that the specified feature is to be enabled/disabled (as per second argument) on reader instances created by this factory.
      */
     @Override
     public void setFeature(final String name, final boolean value)
